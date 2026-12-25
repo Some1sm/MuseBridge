@@ -1,5 +1,7 @@
 # Muse ↔ Claude Code Bridge
 
+[Español](README.es.md)
+
 > Turn Meta's **Muse AI** (`muse.ai`, 1B token referral tier) into a complete, free, production-grade **Coding Agent Harness** for **Claude Code**, Cursor, and local coding tools via automated Playwright Chromium sessions.
 
 ---
